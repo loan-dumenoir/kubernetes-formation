@@ -56,9 +56,10 @@ kubectl get svc -n demo-namespace
 kubectl describe svc demo-service -n demo-namespace
 kubectl get endpoints -n demo-namespace
 ```
-###💡 Si le Service pointe vers un Pod (ex: Nginx), tu verras ses endpoints s’ajouter automatiquement.
 
-##🧮8 Job
+### Si le Service pointe vers un Pod (ex: Nginx), tu verras ses endpoints s’ajouter automatiquement.
+
+## 8 Job
 ```bash
 Copier le code
 kubectl apply -f manifests/job.yml
