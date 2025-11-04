@@ -68,8 +68,7 @@ kubectl describe job demo-job -n demo-namespace
 kubectl get pods -l job-name=demo-job -n demo-namespace
 kubectl logs -l job-name=demo-job -n demo-namespace
 ```
-
-## ⏰ 9️ CronJob
+## 9️ CronJob
 ```bash
 kubectl apply -f manifests/cronjob.yml
 kubectl get cronjobs -n demo-namespace
