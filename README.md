@@ -74,9 +74,9 @@ curl -sfL https://get.k3s.io | sh -s - server --server https://$MASTER_IP:6443 -
 Ensuite nous allons installer un agent sur la dernière machine : 
 
 ```sh
-MASTER_VIP=
+MASTER_IP=
 TOKEN=
-curl -sfL https://get.k3s.io | K3S_URL="https://$MASTER_VIP:6443" K3S_TOKEN="$TOKEN" sh -
+curl -sfL https://get.k3s.io | K3S_URL="https://$MASTER_IP:6443" K3S_TOKEN="$TOKEN" sh -
 ```
 
 en cas de problème il est possible de désinstaller de manière propre : 
