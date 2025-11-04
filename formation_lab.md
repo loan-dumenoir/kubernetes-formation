@@ -75,7 +75,8 @@ kubectl get cronjobs -n demo-namespace
 kubectl describe cronjob <nom-du-cronjob> -n demo-namespace
 kubectl get jobs -n demo-namespace
 ```
-###💡 Pour exécuter manuellement un CronJob :
+
+### Pour exécuter manuellement un CronJob :
 
 ```bash
 kubectl create job --from=cronjob/<nom-du-cronjob> test-run -n demo-namespace
